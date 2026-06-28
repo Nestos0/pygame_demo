@@ -1,0 +1,60 @@
+{
+  "defaults": {
+    "w": 8, "h": 8,
+    "rotated": false,
+    "trimmed": false,
+    "duration": 100,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 8, "h": 8 },
+    "sourceSize": { "w": 8, "h": 8 }
+  },
+  "entities": {
+    "Enemy": [
+      { "id": 1,  "anims": { "main": [{ "x": 32, "y": 16 }] } },
+      { "id": 2,  "anims": { "main": [{ "x": 40, "y": 16 }] } },
+      { "id": 3,  "anims": { "main": [{ "x": 0,  "y": 24 }] } },
+      { "id": 4,  "anims": { "main": [{ "x": 8,  "y": 24 }] } },
+      { "id": 5,  "anims": { "main": [{ "x": 16, "y": 24 }] } },
+      { "id": 6,  "anims": { "main": [{ "x": 24, "y": 24 }] } },
+      { "id": 7,  "anims": { "main": [{ "x": 32, "y": 24 }] } },
+      { "id": 8,  "anims": { "main": [{ "x": 40, "y": 24 }] } },
+      { "id": 9,  "anims": { "main": [{ "x": 0,  "y": 32 }] } },
+      { "id": 10, "anims": { "main": [{ "x": 8,  "y": 32 }] } },
+      { "id": 11, "anims": { "main": [{ "x": 16, "y": 32 }] } },
+      { "id": 12, "anims": { "main": [{ "x": 24, "y": 32 }] } },
+      { "id": 13, "anims": { "main": [{ "x": 32, "y": 32 }] } },
+      { "id": 14, "anims": { "main": [{ "x": 40, "y": 32 }] } },
+      { "id": 15, "anims": { "main": [{ "x": 0,  "y": 40 }] } },
+      { "id": 16, "anims": { "main": [{ "x": 8,  "y": 40 }] } },
+      { "id": 17, "anims": { "main": [{ "x": 16, "y": 40 }] } },
+      { "id": 18, "anims": { "main": [{ "x": 24, "y": 40 }] } },
+      { "id": 19, "anims": { "main": [{ "x": 32, "y": 40 }] } },
+      { "id": 20, "anims": { "main": [{ "x": 40, "y": 40 }] } },
+      { "id": 21, "anims": { "main": [{ "x": 0,  "y": 48 }] } },
+      { "id": 22, "anims": { "main": [{ "x": 8,  "y": 48 }] } },
+      { "id": 23, "anims": { "main": [{ "x": 16, "y": 48 }] } },
+      { "id": 24, "anims": { "main": [{ "x": 24, "y": 48 }] } },
+      { "id": 25, "anims": { "main": [{ "x": 32, "y": 48 }] } },
+      { "id": 26, "anims": { "main": [{ "x": 40, "y": 48 }] } },
+      { "id": 27, "anims": { "main": [{ "x": 0,  "y": 56 }] } },
+      { "id": 28, "anims": { "main": [{ "x": 8,  "y": 56 }] } },
+      { "id": 29, "anims": { "main": [{ "x": 16, "y": 56 }] } },
+      { "id": 30, "anims": { "main": [{ "x": 24, "y": 56 }] } },
+      { "id": 31, "anims": { "main": [{ "x": 32, "y": 56 }] } },
+      { "id": 32, "anims": { "main": [{ "x": 40, "y": 56 }] } },
+      { "id": 33, "anims": { "main": [{ "x": 0,  "y": 64 }] } },
+      { "id": 34, "anims": { "main": [{ "x": 8,  "y": 64 }] } },
+      { "id": 35, "anims": { "main": [{ "x": 16, "y": 64 }] } }
+    ]
+  },
+  "meta": {
+    "app": "http://www.aseprite.org/",
+    "version": "1.3.17.2-dev",
+    "format": "RGBA8888",
+    "size": { "w": 48, "h": 72 },
+    "scale": "1",
+    "layers": [
+      { "name": "Player", "opacity": 255, "blendMode": "normal" },
+      { "name": "Enemy", "opacity": 255, "blendMode": "normal" }
+    ]
+  }
+}
